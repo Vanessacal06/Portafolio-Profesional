@@ -329,3 +329,34 @@ footer {
     grid-template-columns: 1fr;
   }
 }
+
+.custom-card-ai{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  min-height:260px;
+}
+
+.card-logo-text{
+  font-size:72px;
+  font-weight:700;
+  color:#00c8ff;
+  font-family:sans-serif;
+}
+
+
+.custom-card-ai{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  min-height:260px;
+  background:linear-gradient(180deg,#041224,#07182d);
+}
+
+.card-logo-text{
+  font-size:82px;
+  font-weight:800;
+  color:#00c8ff;
+  font-family:sans-serif;
+  letter-spacing:2px;
+}
